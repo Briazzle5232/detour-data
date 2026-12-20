@@ -57,7 +57,7 @@ jobs:
     timeout-minutes: 300
     strategy:
       fail-fast: false
-      max-parallel: 10
+      max-parallel: 6
       matrix:
         state: ${{ fromJson(needs.prepare.outputs.matrix) }}
     steps:
@@ -78,8 +78,13 @@ jobs:
       - name: Build ${{ matrix.state.name }}
         run: |
           build() {
-            java -Xmx10g -jar sources/planetiler.jar --area=${{ matrix.state.geofabrik }} --download --download_dir=sources \
-              --output=${{ matrix.state.id }}.pmtiles --maxzoom=$1 --force
+            # Geofabrik turns away some downloads when many states start at once: wait and retry.
+            for try in 1 2 3 4 5; do
+              java -Xmx10g -jar sources/planetiler.jar --area=${{ matrix.state.geofabrik }} --download --download_dir=sources \
+                --output=${{ matrix.state.id }}.pmtiles --maxzoom=$1 --force && return 0
+              [ $try -lt 5 ] || return 1
+              wait=$((try * 60 + RANDOM % 60)); echo "Attempt $try failed, retrying in ${wait}s"; sleep $wait
+            done
           }
           build 14
           # GitHub release files must stay under 2 GB.
