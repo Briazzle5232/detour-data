@@ -1,0 +1,26 @@
+# Daily: download every mapped license plate camera from OpenStreetMap and
+# publish data/cameras.json.gz for the Detour app.
+name: cameras
+on:
+  schedule:
+    - cron: '17 9 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publish-data
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --test test/*.test.mjs
+      - run: node scripts/build-cameras.mjs out
+      - run: scripts/publish.sh out "Cameras $(date -u +%F)"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
