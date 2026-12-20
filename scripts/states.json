@@ -1,0 +1,257 @@
+[
+ {
+  "id": "alabama",
+  "name": "Alabama",
+  "geofabrik": "us/alabama"
+ },
+ {
+  "id": "alaska",
+  "name": "Alaska",
+  "geofabrik": "us/alaska"
+ },
+ {
+  "id": "arizona",
+  "name": "Arizona",
+  "geofabrik": "us/arizona"
+ },
+ {
+  "id": "arkansas",
+  "name": "Arkansas",
+  "geofabrik": "us/arkansas"
+ },
+ {
+  "id": "california",
+  "name": "California",
+  "geofabrik": "us/california"
+ },
+ {
+  "id": "colorado",
+  "name": "Colorado",
+  "geofabrik": "us/colorado"
+ },
+ {
+  "id": "connecticut",
+  "name": "Connecticut",
+  "geofabrik": "us/connecticut"
+ },
+ {
+  "id": "delaware",
+  "name": "Delaware",
+  "geofabrik": "us/delaware"
+ },
+ {
+  "id": "district-of-columbia",
+  "name": "District of Columbia",
+  "geofabrik": "us/district-of-columbia"
+ },
+ {
+  "id": "florida",
+  "name": "Florida",
+  "geofabrik": "us/florida"
+ },
+ {
+  "id": "georgia",
+  "name": "Georgia",
+  "geofabrik": "us/georgia"
+ },
+ {
+  "id": "hawaii",
+  "name": "Hawaii",
+  "geofabrik": "us/hawaii"
+ },
+ {
+  "id": "idaho",
+  "name": "Idaho",
+  "geofabrik": "us/idaho"
+ },
+ {
+  "id": "illinois",
+  "name": "Illinois",
+  "geofabrik": "us/illinois"
+ },
+ {
+  "id": "indiana",
+  "name": "Indiana",
+  "geofabrik": "us/indiana"
+ },
+ {
+  "id": "iowa",
+  "name": "Iowa",
+  "geofabrik": "us/iowa"
+ },
+ {
+  "id": "kansas",
+  "name": "Kansas",
+  "geofabrik": "us/kansas"
+ },
+ {
+  "id": "kentucky",
+  "name": "Kentucky",
+  "geofabrik": "us/kentucky"
+ },
+ {
+  "id": "louisiana",
+  "name": "Louisiana",
+  "geofabrik": "us/louisiana"
+ },
+ {
+  "id": "maine",
+  "name": "Maine",
+  "geofabrik": "us/maine"
+ },
+ {
+  "id": "maryland",
+  "name": "Maryland",
+  "geofabrik": "us/maryland"
+ },
+ {
+  "id": "massachusetts",
+  "name": "Massachusetts",
+  "geofabrik": "us/massachusetts"
+ },
+ {
+  "id": "michigan",
+  "name": "Michigan",
+  "geofabrik": "us/michigan"
+ },
+ {
+  "id": "minnesota",
+  "name": "Minnesota",
+  "geofabrik": "us/minnesota"
+ },
+ {
+  "id": "mississippi",
+  "name": "Mississippi",
+  "geofabrik": "us/mississippi"
+ },
+ {
+  "id": "missouri",
+  "name": "Missouri",
+  "geofabrik": "us/missouri"
+ },
+ {
+  "id": "montana",
+  "name": "Montana",
+  "geofabrik": "us/montana"
+ },
+ {
+  "id": "nebraska",
+  "name": "Nebraska",
+  "geofabrik": "us/nebraska"
+ },
+ {
+  "id": "nevada",
+  "name": "Nevada",
+  "geofabrik": "us/nevada"
+ },
+ {
+  "id": "new-hampshire",
+  "name": "New Hampshire",
+  "geofabrik": "us/new-hampshire"
+ },
+ {
+  "id": "new-jersey",
+  "name": "New Jersey",
+  "geofabrik": "us/new-jersey"
+ },
+ {
+  "id": "new-mexico",
+  "name": "New Mexico",
+  "geofabrik": "us/new-mexico"
+ },
+ {
+  "id": "new-york",
+  "name": "New York",
+  "geofabrik": "us/new-york"
+ },
+ {
+  "id": "north-carolina",
+  "name": "North Carolina",
+  "geofabrik": "us/north-carolina"
+ },
+ {
+  "id": "north-dakota",
+  "name": "North Dakota",
+  "geofabrik": "us/north-dakota"
+ },
+ {
+  "id": "ohio",
+  "name": "Ohio",
+  "geofabrik": "us/ohio"
+ },
+ {
+  "id": "oklahoma",
+  "name": "Oklahoma",
+  "geofabrik": "us/oklahoma"
+ },
+ {
+  "id": "oregon",
+  "name": "Oregon",
+  "geofabrik": "us/oregon"
+ },
+ {
+  "id": "pennsylvania",
+  "name": "Pennsylvania",
+  "geofabrik": "us/pennsylvania"
+ },
+ {
+  "id": "rhode-island",
+  "name": "Rhode Island",
+  "geofabrik": "us/rhode-island"
+ },
+ {
+  "id": "south-carolina",
+  "name": "South Carolina",
+  "geofabrik": "us/south-carolina"
+ },
+ {
+  "id": "south-dakota",
+  "name": "South Dakota",
+  "geofabrik": "us/south-dakota"
+ },
+ {
+  "id": "tennessee",
+  "name": "Tennessee",
+  "geofabrik": "us/tennessee"
+ },
+ {
+  "id": "texas",
+  "name": "Texas",
+  "geofabrik": "us/texas"
+ },
+ {
+  "id": "utah",
+  "name": "Utah",
+  "geofabrik": "us/utah"
+ },
+ {
+  "id": "vermont",
+  "name": "Vermont",
+  "geofabrik": "us/vermont"
+ },
+ {
+  "id": "virginia",
+  "name": "Virginia",
+  "geofabrik": "us/virginia"
+ },
+ {
+  "id": "washington",
+  "name": "Washington",
+  "geofabrik": "us/washington"
+ },
+ {
+  "id": "west-virginia",
+  "name": "West Virginia",
+  "geofabrik": "us/west-virginia"
+ },
+ {
+  "id": "wisconsin",
+  "name": "Wisconsin",
+  "geofabrik": "us/wisconsin"
+ },
+ {
+  "id": "wyoming",
+  "name": "Wyoming",
+  "geofabrik": "us/wyoming"
+ }
+]

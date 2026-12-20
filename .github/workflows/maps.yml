@@ -1,0 +1,122 @@
+# Monthly: build an offline map file (PMTiles, OpenMapTiles schema, zoom 0-14)
+# for each US state with Planetiler, attach it to the `maps` release, and list
+# it in data/maps.json for the Detour app.
+name: maps
+on:
+  schedule:
+    - cron: '41 6 3 * *'
+  workflow_dispatch:
+    inputs:
+      states:
+        description: 'State ids to build, separated by spaces (e.g. "rhode-island colorado"), or "all"'
+        default: all
+permissions:
+  contents: write
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.matrix.outputs.matrix }}
+      month: ${{ steps.matrix.outputs.month }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: matrix
+        run: |
+          echo "month=$(date -u +%Y-%m)" >> "$GITHUB_OUTPUT"
+          echo "matrix=$(node -e '
+            const all = require("./scripts/states.json");
+            const want = (process.argv[1] || "all").trim().split(/\s+/);
+            const pick = want[0] === "all" ? all : all.filter((s) => want.includes(s.id));
+            if (!pick.length) throw new Error("no matching states");
+            console.log(JSON.stringify(pick));' "${{ inputs.states || 'all' }}")" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 25
+      - uses: actions/cache@v4
+        id: cache
+        with:
+          path: sources
+          key: planetiler-sources-${{ steps.matrix.outputs.month }}
+      # Shared inputs (coastline water, lakes, Natural Earth) are downloaded
+      # once a month and cached for every state's job.
+      - if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          curl -sSL -o planetiler.jar https://github.com/onthegomap/planetiler/releases/latest/download/planetiler.jar
+          mkdir -p sources && mv planetiler.jar sources/
+          cd sources && java -jar planetiler.jar --area=monaco --download --only-download --download_dir=.
+          rm -f monaco*.osm.pbf && ls -la
+      - name: Make sure the release exists
+        run: gh release view maps >/dev/null 2>&1 || gh release create maps --title "Offline maps" --notes "Offline map files for the Detour app, one per US state. Map data © OpenStreetMap contributors (ODbL), built with Planetiler (OpenMapTiles schema)."
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+  build:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        state: ${{ fromJson(needs.prepare.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Free disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost
+          df -h /
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 25
+      - uses: actions/cache/restore@v4
+        with:
+          path: sources
+          key: planetiler-sources-${{ needs.prepare.outputs.month }}
+          fail-on-cache-miss: true
+      - name: Build ${{ matrix.state.name }}
+        run: |
+          build() {
+            java -Xmx10g -jar sources/planetiler.jar --area=${{ matrix.state.geofabrik }} --download --download_dir=sources \
+              --output=${{ matrix.state.id }}.pmtiles --maxzoom=$1 --force
+          }
+          build 14
+          # GitHub release files must stay under 2 GB.
+          if [ "$(stat -c %s ${{ matrix.state.id }}.pmtiles)" -gt 2000000000 ]; then build 13; fi
+          ls -la ${{ matrix.state.id }}.pmtiles
+      - name: Upload
+        run: |
+          gh release upload maps ${{ matrix.state.id }}.pmtiles --clobber
+          mkdir -p info
+          node scripts/map-info.mjs ${{ matrix.state.id }}.pmtiles ${{ matrix.state.id }} "${{ matrix.state.name }}" \
+            "https://github.com/${{ github.repository }}/releases/download/maps/${{ matrix.state.id }}.pmtiles" > info/${{ matrix.state.id }}.json
+          cat info/${{ matrix.state.id }}.json
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: info-${{ matrix.state.id }}
+          path: info/
+
+  manifest:
+    needs: build
+    if: always()
+    runs-on: ubuntu-latest
+    concurrency:
+      group: publish-data
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: info
+          pattern: info-*
+      - run: |
+          curl -sSfL -o old.json "https://raw.githubusercontent.com/${{ github.repository }}/data/maps.json?$(date +%s)" || echo '{"maps":[]}' > old.json
+          mkdir -p out
+          node scripts/manifest.mjs old.json info > out/maps.json
+          cat out/maps.json
+          scripts/publish.sh out "Maps list $(date -u +%F)"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
