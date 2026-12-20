@@ -77,14 +77,19 @@ jobs:
           fail-on-cache-miss: true
       - name: Build ${{ matrix.state.name }}
         run: |
+          pbf=sources/${{ matrix.state.id }}.osm.pbf
+          # Fetch the state directly, retrying: Geofabrik turns some requests away when many states start at once.
+          for try in 1 2 3 4 5 6; do
+            curl -fsSL --retry 3 --retry-all-errors --retry-delay 20 -o $pbf \
+              https://download.geofabrik.de/north-america/${{ matrix.state.geofabrik }}-latest.osm.pbf && break
+            [ $try -lt 6 ] || exit 1
+            wait=$((try * 60 + RANDOM % 60)); echo "Download attempt $try failed, retrying in ${wait}s"; sleep $wait
+          done
+          ls -la $pbf
+          # The other sources (water, lakes, Natural Earth) come from the prepare job's cache.
           build() {
-            # Geofabrik turns away some downloads when many states start at once: wait and retry.
-            for try in 1 2 3 4 5; do
-              java -Xmx10g -jar sources/planetiler.jar --area=${{ matrix.state.geofabrik }} --download --download_dir=sources \
-                --output=${{ matrix.state.id }}.pmtiles --maxzoom=$1 --force && return 0
-              [ $try -lt 5 ] || return 1
-              wait=$((try * 60 + RANDOM % 60)); echo "Attempt $try failed, retrying in ${wait}s"; sleep $wait
-            done
+            java -Xmx10g -jar sources/planetiler.jar --osm_path=$pbf --download_dir=sources \
+              --output=${{ matrix.state.id }}.pmtiles --maxzoom=$1 --force
           }
           build 14
           # GitHub release files must stay under 2 GB.
