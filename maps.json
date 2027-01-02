@@ -1,0 +1,772 @@
+{
+ "v": 1,
+ "schema": "openmaptiles",
+ "updated": "2026-12-20T12:00:05.321Z",
+ "maps": [
+  {
+   "id": "alabama",
+   "name": "Alabama",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/alabama.pmtiles",
+   "bytes": 167542931,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -88.483889,
+    29.954937,
+    -84.883364,
+    35.0087199
+   ]
+  },
+  {
+   "id": "alaska",
+   "name": "Alaska",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/alaska.pmtiles",
+   "bytes": 766583023,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -180,
+    49.8089,
+    180,
+    73.79794
+   ]
+  },
+  {
+   "id": "arizona",
+   "name": "Arizona",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/arizona.pmtiles",
+   "bytes": 271694515,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -114.8325,
+    30.05891,
+    -109.0437,
+    37.00596
+   ]
+  },
+  {
+   "id": "arkansas",
+   "name": "Arkansas",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/arkansas.pmtiles",
+   "bytes": 112709637,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -94.62217,
+    33.0038,
+    -89.63987,
+    36.55212
+   ]
+  },
+  {
+   "id": "california",
+   "name": "California",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/california.pmtiles",
+   "bytes": 777166638,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -125.8935,
+    32.48171,
+    -114.1291,
+    42.01618
+   ]
+  },
+  {
+   "id": "colorado",
+   "name": "Colorado",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/colorado.pmtiles",
+   "bytes": 317912107,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -109.0631,
+    36.56774,
+    -100.4637,
+    41.00403
+   ]
+  },
+  {
+   "id": "connecticut",
+   "name": "Connecticut",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/connecticut.pmtiles",
+   "bytes": 104141087,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -73.72889,
+    40.96401,
+    -71.7853,
+    42.05229
+   ]
+  },
+  {
+   "id": "delaware",
+   "name": "Delaware",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/delaware.pmtiles",
+   "bytes": 20662737,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -75.78974,
+    38.45043,
+    -74.96121,
+    40.03221
+   ]
+  },
+  {
+   "id": "district-of-columbia",
+   "name": "District of Columbia",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/district-of-columbia.pmtiles",
+   "bytes": 8125689,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -77.1200999,
+    38.790988,
+    -76.90906,
+    38.99603
+   ]
+  },
+  {
+   "id": "florida",
+   "name": "Florida",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/florida.pmtiles",
+   "bytes": 633135383,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -88.70372,
+    23.68312,
+    -77.72359,
+    31.003067
+   ]
+  },
+  {
+   "id": "georgia",
+   "name": "Georgia",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/georgia.pmtiles",
+   "bytes": 263128777,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -85.6068,
+    30.35365,
+    -80.7431299,
+    35.00356
+   ]
+  },
+  {
+   "id": "hawaii",
+   "name": "Hawaii",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/hawaii.pmtiles",
+   "bytes": 24002314,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -179.8483,
+    10.83575,
+    -137.5228,
+    29.09624
+   ]
+  },
+  {
+   "id": "idaho",
+   "name": "Idaho",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/idaho.pmtiles",
+   "bytes": 134838664,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -117.246,
+    41.98306,
+    -111.0431,
+    49.1346599
+   ]
+  },
+  {
+   "id": "illinois",
+   "name": "Illinois",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/illinois.pmtiles",
+   "bytes": 273979716,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -91.51608,
+    36.96731,
+    -87.49264,
+    42.50941
+   ]
+  },
+  {
+   "id": "indiana",
+   "name": "Indiana",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/indiana.pmtiles",
+   "bytes": 170509739,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -88.10327,
+    37.6270499,
+    -84.50399,
+    41.76301
+   ]
+  },
+  {
+   "id": "iowa",
+   "name": "Iowa",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/iowa.pmtiles",
+   "bytes": 141536686,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -96.6426,
+    40.37266,
+    -90.13581,
+    43.50182
+   ]
+  },
+  {
+   "id": "kansas",
+   "name": "Kansas",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/kansas.pmtiles",
+   "bytes": 138321998,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -107.3034,
+    33.40115,
+    -94.58926,
+    40.00681
+   ]
+  },
+  {
+   "id": "kentucky",
+   "name": "Kentucky",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/kentucky.pmtiles",
+   "bytes": 131817700,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -89.61845,
+    36.49325,
+    -81.9551199,
+    39.20518
+   ]
+  },
+  {
+   "id": "louisiana",
+   "name": "Louisiana",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/louisiana.pmtiles",
+   "bytes": 139674960,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -94.04376,
+    28.14452,
+    -88.6668399,
+    33.0202499
+   ]
+  },
+  {
+   "id": "maine",
+   "name": "Maine",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/maine.pmtiles",
+   "bytes": 117864113,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -71.45045,
+    42.85443,
+    -65.856172,
+    48.15552
+   ]
+  },
+  {
+   "id": "maryland",
+   "name": "Maryland",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/maryland.pmtiles",
+   "bytes": 148173288,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -79.48857,
+    37.88396,
+    -74.9540789,
+    40.17054
+   ]
+  },
+  {
+   "id": "massachusetts",
+   "name": "Massachusetts",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/massachusetts.pmtiles",
+   "bytes": 176369571,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -73.51096,
+    40.82573,
+    -68.71948,
+    42.88768
+   ]
+  },
+  {
+   "id": "michigan",
+   "name": "Michigan",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/michigan.pmtiles",
+   "bytes": 292743882,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -90.41981,
+    41.69439,
+    -79.04667,
+    49.32486
+   ]
+  },
+  {
+   "id": "minnesota",
+   "name": "Minnesota",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/minnesota.pmtiles",
+   "bytes": 305910795,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -97.27158,
+    43.49909,
+    -89.36208,
+    49.99714
+   ]
+  },
+  {
+   "id": "mississippi",
+   "name": "Mississippi",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/mississippi.pmtiles",
+   "bytes": 89513131,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -91.65857,
+    30.04168,
+    -88.09292,
+    35.0005499
+   ]
+  },
+  {
+   "id": "missouri",
+   "name": "Missouri",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/missouri.pmtiles",
+   "bytes": 209820621,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -95.77751,
+    35.99466,
+    -88.87132,
+    40.6166399
+   ]
+  },
+  {
+   "id": "montana",
+   "name": "Montana",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/montana.pmtiles",
+   "bytes": 158029461,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -116.0518,
+    44.3555599,
+    -102.685,
+    49.69326
+   ]
+  },
+  {
+   "id": "nebraska",
+   "name": "Nebraska",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/nebraska.pmtiles",
+   "bytes": 107352893,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -104.7300999,
+    40.00015,
+    -95.30703,
+    43.00172
+   ]
+  },
+  {
+   "id": "nevada",
+   "name": "Nevada",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/nevada.pmtiles",
+   "bytes": 114067532,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -120.0074,
+    35.00053,
+    -114.0379,
+    42.00391
+   ]
+  },
+  {
+   "id": "new-hampshire",
+   "name": "New Hampshire",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/new-hampshire.pmtiles",
+   "bytes": 63418747,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -72.5588,
+    42.6966899,
+    -70.48692,
+    45.44612
+   ]
+  },
+  {
+   "id": "new-jersey",
+   "name": "New Jersey",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/new-jersey.pmtiles",
+   "bytes": 127806928,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -75.8350899,
+    38.55502,
+    -73.67898,
+    41.35807
+   ]
+  },
+  {
+   "id": "new-mexico",
+   "name": "New Mexico",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/new-mexico.pmtiles",
+   "bytes": 153163096,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -109.0504,
+    27.02788,
+    -96.11707,
+    37.00184
+   ]
+  },
+  {
+   "id": "new-york",
+   "name": "New York",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/new-york.pmtiles",
+   "bytes": 354569226,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -79.82402,
+    40.439216,
+    -71.660801,
+    45.07133
+   ]
+  },
+  {
+   "id": "north-carolina",
+   "name": "North Carolina",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/north-carolina.pmtiles",
+   "bytes": 327348717,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -84.32219,
+    32.55781,
+    -73.7396,
+    36.58979
+   ]
+  },
+  {
+   "id": "north-dakota",
+   "name": "North Dakota",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/north-dakota.pmtiles",
+   "bytes": 111904373,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -105.0844,
+    45.93448,
+    -96.55292,
+    49.70865
+   ]
+  },
+  {
+   "id": "ohio",
+   "name": "Ohio",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/ohio.pmtiles",
+   "bytes": 282849184,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -84.8219,
+    38.09861,
+    -79.89951,
+    43.48236
+   ]
+  },
+  {
+   "id": "oklahoma",
+   "name": "Oklahoma",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/oklahoma.pmtiles",
+   "bytes": 155760093,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -103.0078149,
+    33.613476,
+    -94.429894,
+    37.011328
+   ]
+  },
+  {
+   "id": "oregon",
+   "name": "Oregon",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/oregon.pmtiles",
+   "bytes": 231333470,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -126.3879,
+    41.9634,
+    -116.4545,
+    46.3034899
+   ]
+  },
+  {
+   "id": "pennsylvania",
+   "name": "Pennsylvania",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/pennsylvania.pmtiles",
+   "bytes": 298660408,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -81.37832,
+    38.92139,
+    -74.687612,
+    42.5164929
+   ]
+  },
+  {
+   "id": "rhode-island",
+   "name": "Rhode Island",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/rhode-island.pmtiles",
+   "bytes": 34520124,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -71.91456,
+    40.9992,
+    -71.063691,
+    42.01938
+   ]
+  },
+  {
+   "id": "south-carolina",
+   "name": "South Carolina",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/south-carolina.pmtiles",
+   "bytes": 155793755,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -83.3562199,
+    32.02967,
+    -78.51867,
+    35.2184
+   ]
+  },
+  {
+   "id": "south-dakota",
+   "name": "South Dakota",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/south-dakota.pmtiles",
+   "bytes": 77322694,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -104.9132,
+    42.47744,
+    -96.43595,
+    45.94831
+   ]
+  },
+  {
+   "id": "tennessee",
+   "name": "Tennessee",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/tennessee.pmtiles",
+   "bytes": 168455178,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -90.31329,
+    34.98269,
+    -81.64416,
+    36.68075
+   ]
+  },
+  {
+   "id": "texas",
+   "name": "Texas",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/texas.pmtiles",
+   "bytes": 594362507,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -106.9125,
+    25.66764,
+    -93.01897,
+    36.5261799
+   ]
+  },
+  {
+   "id": "utah",
+   "name": "Utah",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/utah.pmtiles",
+   "bytes": 186406326,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -114.0556,
+    36.9963,
+    -109.0394,
+    42.00323
+   ]
+  },
+  {
+   "id": "vermont",
+   "name": "Vermont",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/vermont.pmtiles",
+   "bytes": 49872461,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -73.43943,
+    42.724979,
+    -71.46476,
+    45.1839749
+   ]
+  },
+  {
+   "id": "virginia",
+   "name": "Virginia",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/virginia.pmtiles",
+   "bytes": 298298979,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -83.67841,
+    36.53798,
+    -74.29751,
+    39.46901
+   ]
+  },
+  {
+   "id": "washington",
+   "name": "Washington",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/washington.pmtiles",
+   "bytes": 320173019,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -126.7423,
+    45.53882,
+    -116.911526,
+    49.00708
+   ]
+  },
+  {
+   "id": "west-virginia",
+   "name": "West Virginia",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/west-virginia.pmtiles",
+   "bytes": 135556418,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -82.64965,
+    37.19858,
+    -77.7141,
+    40.92069
+   ]
+  },
+  {
+   "id": "wisconsin",
+   "name": "Wisconsin",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/wisconsin.pmtiles",
+   "bytes": 271426170,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -92.89089,
+    42.48899,
+    -86.20021,
+    47.41451
+   ]
+  },
+  {
+   "id": "wyoming",
+   "name": "Wyoming",
+   "url": "https://github.com/Briazzle5232/detour-data/releases/download/maps/wyoming.pmtiles",
+   "bytes": 118813212,
+   "built": "2026-12-20",
+   "minzoom": 0,
+   "maxzoom": 14,
+   "bounds": [
+    -111.0576,
+    40.983393,
+    -103.941289,
+    45.019532
+   ]
+  }
+ ]
+}
